@@ -9,7 +9,7 @@ Next.js 16 App Router application continuing the Garage Car Build & Telemetry do
 4. Build production bundle: `npm run build`
 
 ## Production URL (Vercel Bonus)
-Add your deployed Vercel URL here once deployed (e.g., `https://your-mission6-app.vercel.app`).
+mission6-sandy.vercel.app
 
 ## AI Usage & Supervision
 I used Gemini as an architectural consultant to design the Next.js 16 App Router folder structure, dynamic `[slug]` route, `/api/builds` Route Handler, and Vitest test suite.
